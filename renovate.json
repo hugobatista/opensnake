@@ -14,10 +14,7 @@
   "prHourlyLimit": 2,
   "prConcurrentLimit": 10,
   "lockFileMaintenance": {
-    "enabled": true,
-    "schedule": [
-      "before 4am on monday"
-    ]
+    "enabled": true
   },
   "packageRules": [
     {
