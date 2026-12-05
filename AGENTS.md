@@ -35,8 +35,9 @@ uv run hatch run check         # lint-check -> format-check -> test -> typecheck
 
 ## Conventions
 
-- **ruff**: line-length 80, double quotes, target py311
-- **mypy**: strict, checks `src/` only (excludes `tests/`)
+- **Python runtime**: pinned in `.python-version`; Renovate updates it with `requires-python`
+- **ruff**: line-length 80, double quotes, target inferred from `requires-python`
+- **mypy**: strict, checks `src/` only (excludes `tests/`); uses the `.python-version` interpreter
 - **Coverage**: `fail_under = 27` — only engine + config are unit-testable; renderer/daemon require display and aren't tested
 - **pytest**: `--tb=short --strict-markers --cov --cov-report=term-missing`, `pythonpath = ["src"]`
 - **uv required-version = "0.11.18"**, hatchling build backend

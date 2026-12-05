@@ -41,6 +41,8 @@ When the model starts thinking, the game opens. When it finishes, the game vanis
 
 ## Installation
 
+Requires Python 3.13+; the runtime is pinned in `.python-version`.
+
 ```bash
 pip install opensnake
 # or for the cool kids
