@@ -7,7 +7,7 @@ license = "MIT"
 authors = [
     { name = "Hugo Batista <code at hugobatista.com>" }
 ]
-requires-python = ">=3.13,<3.14"
+requires-python = ">=3.15,<3.16"
 dependencies = [
     "pygame>=2.6,<3.0",
     "typer>=0.12,<1.0",
