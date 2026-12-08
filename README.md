@@ -2,9 +2,8 @@
 
 > The agent is thinking. You're doomscrolling. There's a better way.
 
-[![GitHub Tag](https://img.shields.io/github/v/tag/hugobatista/opensnake?logo=github&label=latest)](https://go.hugobatista.com/gh/hugobatista/opensnake/releases)
-[![Lint](https://img.shields.io/github/actions/workflow/status/hugobatista/opensnake/lint.yml?label=Lint)](https://go.hugobatista.com/gh/hugobatista/opensnake/actions/workflows/lint.yml)
-[![Test](https://img.shields.io/github/actions/workflow/status/hugobatista/opensnake/test.yml?label=Test)](https://go.hugobatista.com/gh/hugobatista/opensnake/actions/workflows/test.yml)
+[![GitHub Tag](https://img.shields.io/github/v/tag/hugobatista/opensnake?logo=github&label=latest)](https://go.hugobatista.com/gh/opensnake/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/hugobatista/opensnake/ci.yml?label=CI)](https://go.hugobatista.com/gh/opensnake/actions/workflows/ci.yml)
 [![PyPI - Version](https://img.shields.io/pypi/v/opensnake.svg)](https://pypi.org/project/opensnake)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://docs.renovatebot.com)
