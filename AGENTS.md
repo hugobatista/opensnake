@@ -35,7 +35,7 @@ uv run hatch run check         # lint-check -> format-check -> test -> typecheck
 
 ## Conventions
 
-- **Python runtime**: pinned in `.python-version`; Renovate updates it independently (capped below 3.14 while pygame lacks support). `requires-python` (floor 3.12) is a manual policy decision.
+- **Python runtime**: pinned in `.python-version`; the floor and any cap are defined in `pyproject.toml`. Renovate manages runtime updates; see `renovate.json`. The runtime is capped while pygame lacks support for newer Python.
 - **ruff**: line-length 80, double quotes, target inferred from `requires-python`
 - **mypy**: strict, checks `src/` only (excludes `tests/`); uses the `.python-version` interpreter
 - **Coverage**: `fail_under = 27` — only engine + config are unit-testable; renderer/daemon require display and aren't tested
