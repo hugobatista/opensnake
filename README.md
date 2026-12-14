@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Deprecated — moved to [`hugobatista/opencode-snake-game`](https://github.com/hugobatista/opencode-snake-game).**
+> This repository is archived. The V2 plugin, the standalone game binary and the
+> current documentation live in the new repository. The `opensnake` PyPI package
+> is deprecated; install `opencode-snake-game` instead.
+
 # opensnake 🐍
 
 > The agent is thinking. You're doomscrolling. There's a better way.
